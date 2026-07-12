@@ -9,3 +9,23 @@
 <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="340" alt="coding"/>
 
 </div>
+
+<br/>
+
+## 🌟 About Me
+
+```python
+gagan = {
+    "name"     : "Gagan Karnati",
+    "school"   : "Ohio State University — CS",
+    "passions" : ["AI/ML", "Full-Stack", "Hackathons", "Data Science"],
+    "building" : "AI-powered tools that actually solve real problems",
+    "learning" : ["LLMs", "RAG pipelines", "System Design"],
+    "fun_fact" : "Shipped in Python, JS, Java, C#, Ruby & more 🔥"
+}
+```
+
+- 🔭 Currently building AI tools that solve everyday problems
+- 🌱 Deep-diving into **LLMs, RAG pipelines, and System Design**
+- 🏆 Love competing in hackathons and shipping fast
+- 📚 CS Student @ **Ohio State University**
