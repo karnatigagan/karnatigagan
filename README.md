@@ -1,50 +1,34 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000010,50:0a0a2e,100:000010&height=220&section=header&text=Gagan%20Karnati&fontSize=52&fontColor=c3d9ff&animation=twinkling&fontAlignY=38&desc=%E2%9C%A6%20CS%20Student%20%7C%20Builder%20%7C%20AI%20Enthusiast%20%E2%9C%A6&descSize=18&descAlignY=58&descFontColor=7aa7ff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000010,50:0a0a2e,100:000010&height=170&section=header&text=Gagan%20Karnati&fontSize=44&fontColor=c3d9ff&animation=twinkling&fontAlignY=38&desc=%E2%9C%A6%20CS%20Student%20%7C%20Builder%20%7C%20AI%20Enthusiast%20%E2%9C%A6&descSize=16&descAlignY=58&descFontColor=7aa7ff" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7AA7FF&center=true&vCenter=true&random=false&width=560&lines=%F0%9F%9A%80+Exploring+the+universe+of+code;CS+Student+%40+Ohio+State+University;Building+AI-powered+tools+%F0%9F%A4%96;Full-Stack+%E2%80%A2+ML+%E2%80%A2+Data+Science;Always+learning%2C+always+shipping+%F0%9F%8C%8C)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7AA7FF&center=true&vCenter=true&random=false&width=500&lines=%F0%9F%9A%80+Exploring+the+universe+of+code;CS+Student+%40+Ohio+State+University;Full-Stack+%E2%80%A2+ML+%E2%80%A2+Data+Science;Always+learning%2C+always+shipping+%F0%9F%8C%8C)](https://git.io/typing-svg)
 
-<br/>
-
-<img src="https://media.giphy.com/media/077i6AULCXc0FKTj9s/giphy.gif" width="300" alt="coding in space"/>
+<img src="https://media.giphy.com/media/077i6AULCXc0FKTj9s/giphy.gif" width="220" alt="coding in space"/>
 
 </div>
 
-<br/>
-
-<div align="center">✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦</div>
-
-<br/>
+<div align="center">✦ · ˚ · ✦ · ˚ · ✦ · ˚ · ✦</div>
 
 ## 🌌 About Me
 
 ```python
 mission_log = {
-    "name"      : "Gagan Karnati",
-    "base"      : "Ohio State University — CS",
-    "passions"  : ["AI/ML", "Full-Stack", "Hackathons", "Data Science"],
-    "mission"   : "Building AI-powered tools that actually solve real problems",
-    "studying"  : ["LLMs", "RAG pipelines", "System Design"],
-    "fuel"      : "Coffee, curiosity & clean code ☕"
+    "name"     : "Gagan Karnati",
+    "base"     : "Ohio State University — CS",
+    "passions" : ["AI/ML", "Full-Stack", "Hackathons", "Data Science"],
+    "mission"  : "Building AI-powered tools that solve real problems",
+    "studying" : ["LLMs", "RAG pipelines", "System Design"],
+    "fuel"     : "Coffee, curiosity & clean code ☕"
 }
 ```
 
-- 🚀 Currently building AI tools that solve everyday problems
-- 🌱 Deep-diving into **LLMs, RAG pipelines, and System Design**
-- 🏆 Love competing in hackathons and shipping fast
-- 📡 CS Student @ **Ohio State University**
-
-<br/>
-
-<div align="center">✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦</div>
-
-<br/>
+<div align="center">✦ · ˚ · ✦ · ˚ · ✦ · ˚ · ✦</div>
 
 ## 🛸 Tech Stack
 
 **Languages**
 <br/>
-
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
@@ -57,7 +41,6 @@ mission_log = {
 
 **Frameworks & Libraries**
 <br/>
-
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
@@ -71,7 +54,6 @@ mission_log = {
 
 **AI / ML**
 <br/>
-
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
@@ -83,7 +65,6 @@ mission_log = {
 
 **Data & Tools**
 <br/>
-
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
@@ -95,43 +76,25 @@ mission_log = {
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
 </p>
 
-<br/>
-
-<div align="center">✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦</div>
-
-<br/>
+<div align="center">✦ · ˚ · ✦ · ˚ · ✦ · ˚ · ✦</div>
 
 ## 📡 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=karnatigagan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=000010&title_color=7aa7ff&icon_color=a78bfa&text_color=c3d9ff&include_all_commits=true&count_private=true" height="175"/>
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karnatigagan&layout=compact&theme=tokyonight&hide_border=true&bg_color=000010&title_color=7aa7ff&text_color=c3d9ff&langs_count=8" height="175"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=karnatigagan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=000010&title_color=7aa7ff&icon_color=a78bfa&text_color=c3d9ff" height="160"/>
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karnatigagan&layout=compact&theme=tokyonight&hide_border=true&bg_color=000010&title_color=7aa7ff&text_color=c3d9ff&langs_count=6" height="160"/>
 </div>
-
-<br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=karnatigagan&theme=tokyonight-duo&hide_border=true&background=000010&fire=a78bfa&ring=7aa7ff&currStreakLabel=7aa7ff&sideLabels=c3d9ff&dates=7aa7ff99" width="55%"/>
+  <img src="https://streak-stats.demolab.com?user=karnatigagan&theme=tokyonight&hide_border=true&background=000010&fire=a78bfa&ring=7aa7ff&currStreakLabel=7aa7ff" width="52%"/>
 </div>
-
-<br/>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=karnatigagan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" width="95%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=karnatigagan&theme=tokyo-night&hide_border=true&bg_color=000010&color=7aa7ff&line=a78bfa&point=c3d9ff&area=true&area_color=a78bfa" width="92%"/>
 </div>
 
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=karnatigagan&theme=tokyo-night&hide_border=true&bg_color=000010&color=7aa7ff&line=a78bfa&point=c3d9ff&area=true&area_color=a78bfa" width="95%"/>
-</div>
-
-<br/>
-
-<div align="center">✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦</div>
-
-<br/>
+<div align="center">✦ · ˚ · ✦ · ˚ · ✦ · ˚ · ✦</div>
 
 ## 🌠 Let's Connect
 
@@ -152,9 +115,7 @@ mission_log = {
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=karnatigagan&color=7aa7ff&style=flat-square&label=✦ Visitors from across the galaxy"/>
+  <img src="https://komarev.com/ghpvc/?username=karnatigagan&color=7aa7ff&style=flat-square&label=✦+Visitors+from+across+the+galaxy"/>
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000010,50:0a0a2e,100:000010&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000010,50:0a0a2e,100:000010&height=100&section=footer" width="100%"/>
