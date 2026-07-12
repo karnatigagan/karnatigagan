@@ -152,7 +152,7 @@ mission_log = {
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=karnatigagan&color=7aa7ff&style=flat-square&label=Profile+Views"/>
+  <img src="https://komarev.com/ghpvc/?username=karnatigagan&color=7aa7ff&style=flat-square&label=✦ Visitors from across the galaxy"/>
 </div>
 
 <br/>
