@@ -9,3 +9,27 @@
 <img src="https://media.giphy.com/media/077i6AULCXc0FKTj9s/giphy.gif" width="300" alt="coding in space"/>
 
 </div>
+
+<br/>
+
+<div align="center">✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦</div>
+
+<br/>
+
+## 🌌 About Me
+
+```python
+mission_log = {
+    "name"      : "Gagan Karnati",
+    "base"      : "Ohio State University — CS",
+    "passions"  : ["AI/ML", "Full-Stack", "Hackathons", "Data Science"],
+    "mission"   : "Building AI-powered tools that actually solve real problems",
+    "studying"  : ["LLMs", "RAG pipelines", "System Design"],
+    "fuel"      : "Coffee, curiosity & clean code ☕"
+}
+```
+
+- 🚀 Currently building AI tools that solve everyday problems
+- 🌱 Deep-diving into **LLMs, RAG pipelines, and System Design**
+- 🏆 Love competing in hackathons and shipping fast
+- 📡 CS Student @ **Ohio State University**
