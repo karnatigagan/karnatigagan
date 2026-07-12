@@ -94,3 +94,35 @@ mission_log = {
   <img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
 </p>
+
+<br/>
+
+<div align="center">✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦</div>
+
+<br/>
+
+## 📡 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=karnatigagan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=000010&title_color=7aa7ff&icon_color=a78bfa&text_color=c3d9ff&include_all_commits=true&count_private=true" height="175"/>
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karnatigagan&layout=compact&theme=tokyonight&hide_border=true&bg_color=000010&title_color=7aa7ff&text_color=c3d9ff&langs_count=8" height="175"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=karnatigagan&theme=tokyonight-duo&hide_border=true&background=000010&fire=a78bfa&ring=7aa7ff&currStreakLabel=7aa7ff&sideLabels=c3d9ff&dates=7aa7ff99" width="55%"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=karnatigagan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" width="95%"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=karnatigagan&theme=tokyo-night&hide_border=true&bg_color=000010&color=7aa7ff&line=a78bfa&point=c3d9ff&area=true&area_color=a78bfa" width="95%"/>
+</div>
