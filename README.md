@@ -104,3 +104,31 @@ gagan = {
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=karnatigagan&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=58a6ff" width="95%"/>
 </div>
+
+<br/>
+
+## 🤝 Let's Connect
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/gagan-karnati-6938b6193/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="mailto:karnatigagan@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/karnatigagan">
+    <img src="https://img.shields.io/github/followers/karnatigagan?label=Follow&style=for-the-badge&logo=github&color=181717"/>
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=karnatigagan&color=58a6ff&style=flat-square&label=Profile+Views"/>
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,30&height=120&section=footer" width="100%"/>
