@@ -126,3 +126,35 @@ mission_log = {
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=karnatigagan&theme=tokyo-night&hide_border=true&bg_color=000010&color=7aa7ff&line=a78bfa&point=c3d9ff&area=true&area_color=a78bfa" width="95%"/>
 </div>
+
+<br/>
+
+<div align="center">✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦</div>
+
+<br/>
+
+## 🌠 Let's Connect
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/gagan-karnati-6938b6193/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="mailto:karnatigagan@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/karnatigagan">
+    <img src="https://img.shields.io/github/followers/karnatigagan?label=Follow&style=for-the-badge&logo=github&color=181717"/>
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=karnatigagan&color=7aa7ff&style=flat-square&label=Profile+Views"/>
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000010,50:0a0a2e,100:000010&height=120&section=footer" width="100%"/>
